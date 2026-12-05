@@ -1,22 +1,36 @@
 #card{
     border-style: solid;
     width: 350px;
-    text-align:center;
-    border-radius:40px;
-    border-color:rgb(43, 226, 177);
-    overflow:hidden;
-    margin-left:auto;
-    margin-right:auto;
-
+    text-align: center;
+    border-radius: 40px;
+    border-color:black;
+    overflow: hidden;
+    margin-left: auto;
+    margin-right: auto;
 }
 #card img{
-    width: 100%;
-    ;
+    width: 100%
 }
 #card button{
-    width:70%;
-    border-radius:10px;
-    padding:4px;
-    margin-bottom:5px;
-
+    width: 70%;
+    border-radius: 15px;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+#navbar{
+    border-style: solid;
+    text-align: center;
+    background-color: burlywood;
+}
+#navbar a{
+    padding: 20px;
+    text-decoration: none;
+    color: black;
+}
+body{
+    background-color: gray;
+}
+#card{
+    margin-top: 30px;
+    background-color: white;
 }
